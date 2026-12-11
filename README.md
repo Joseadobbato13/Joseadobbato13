@@ -4,7 +4,7 @@
 <img src="assets/banner.jpg" alt="BIM Specialists — by J. Adobbato & A. Rangel" width="100%"/>
 
 <a href="https://github.com/Joseadobbato13">
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&pause=1000&color=D0703A&center=true&vCenter=true&width=600&lines=Coordinaci%C3%B3n+y+automatizaci%C3%B3n+BIM;Civil+3D+%E2%80%A2+Revit+%E2%80%A2+Navisworks+%E2%80%A2+Tekla;Mediciones+desde+el+modelo+%E2%80%A2+4D+%E2%80%A2+IA" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&pause=1000&color=27B9DA&center=true&vCenter=true&width=600&lines=Coordinaci%C3%B3n+y+automatizaci%C3%B3n+BIM;Civil+3D+%E2%80%A2+Revit+%E2%80%A2+Navisworks+%E2%80%A2+Tekla;Mediciones+desde+el+modelo+%E2%80%A2+4D+%E2%80%A2+IA" alt="typing"/>
 </a>
 
 </div>
@@ -37,21 +37,21 @@ modelo**, con herramientas propias en **C# .NET**, **Python** y **Dynamo** sobre
 
 <br/><br/>
 
-![Civil 3D](https://img.shields.io/badge/Civil_3D-E0843A?style=flat-square&logo=autodesk&logoColor=white)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-D0703A?style=flat-square&logo=autodesk&logoColor=white)
-![Revit](https://img.shields.io/badge/Revit-C25B31?style=flat-square&logo=autodesk&logoColor=white)
-![Navisworks](https://img.shields.io/badge/Navisworks-B4472A?style=flat-square&logo=autodesk&logoColor=white)
-![Dynamo](https://img.shields.io/badge/Dynamo-9A3524?style=flat-square&logo=autodesk&logoColor=white)
-![IFC](https://img.shields.io/badge/IFC-7A1E1A?style=flat-square&logo=buildingsmart&logoColor=white)
+![Civil 3D](https://img.shields.io/badge/Civil_3D-27B9DA?style=flat-square&logo=autodesk&logoColor=white)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-1F9FC2?style=flat-square&logo=autodesk&logoColor=white)
+![Revit](https://img.shields.io/badge/Revit-16799A?style=flat-square&logo=autodesk&logoColor=white)
+![Navisworks](https://img.shields.io/badge/Navisworks-0E5E80?style=flat-square&logo=autodesk&logoColor=white)
+![Dynamo](https://img.shields.io/badge/Dynamo-0E3A5A?style=flat-square&logo=autodesk&logoColor=white)
+![IFC](https://img.shields.io/badge/IFC-0A1628?style=flat-square&logo=buildingsmart&logoColor=white)
 <br/>
-![Tekla Structures](https://img.shields.io/badge/Tekla_Structures-C25B31?style=flat-square)
-![Tekla Structural Designer](https://img.shields.io/badge/Tekla_Structural_Designer-9A3524?style=flat-square)
-![QGIS](https://img.shields.io/badge/QGIS-B4472A?style=flat-square&logo=qgis&logoColor=white)
+![Tekla Structures](https://img.shields.io/badge/Tekla_Structures-16799A?style=flat-square)
+![Tekla Structural Designer](https://img.shields.io/badge/Tekla_Structural_Designer-0E3A5A?style=flat-square)
+![QGIS](https://img.shields.io/badge/QGIS-0E5E80?style=flat-square&logo=qgis&logoColor=white)
 <br/>
-![Python](https://img.shields.io/badge/Python-7A1E1A?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23_.NET_8-9A3524?style=flat-square&logo=dotnet&logoColor=white)
-![AutoLISP](https://img.shields.io/badge/AutoLISP-B4472A?style=flat-square&logo=autodesk&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP_%C2%B7_IA-D0703A?style=flat-square)
+![Python](https://img.shields.io/badge/Python-0A1628?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23_.NET_8-0E3A5A?style=flat-square&logo=dotnet&logoColor=white)
+![AutoLISP](https://img.shields.io/badge/AutoLISP-0E5E80?style=flat-square&logo=autodesk&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_%C2%B7_IA-1F9FC2?style=flat-square)
 
 </div>
 
@@ -80,7 +80,7 @@ modelo**, con herramientas propias en **C# .NET**, **Python** y **Dynamo** sobre
 
 | Proyecto | Descripción | Stack |
 |----------|-------------|-------|
-| **[tekla-mcp](https://github.com/Joseadobbato13/tekla-mcp)** | Servidor MCP para Tekla Structures y Tekla Structural Designer: modelar, calcular y devolver el modelo dimensionado. Código abierto | ![Tekla](https://img.shields.io/badge/Tekla-C25B31?style=flat-square) ![.NET](https://img.shields.io/badge/.NET-9A3524?style=flat-square&logo=dotnet&logoColor=white) ![Python](https://img.shields.io/badge/Python-7A1E1A?style=flat-square&logo=python&logoColor=white) |
+| **[tekla-mcp](https://github.com/Joseadobbato13/tekla-mcp)** | Servidor MCP para Tekla Structures y Tekla Structural Designer: modelar, calcular y devolver el modelo dimensionado. Código abierto | ![Tekla](https://img.shields.io/badge/Tekla-16799A?style=flat-square) ![.NET](https://img.shields.io/badge/.NET-0E3A5A?style=flat-square&logo=dotnet&logoColor=white) ![Python](https://img.shields.io/badge/Python-0A1628?style=flat-square&logo=python&logoColor=white) |
 
 <a href="https://github.com/Joseadobbato13/tekla-mcp"><img src="https://raw.githubusercontent.com/Joseadobbato13/tekla-mcp/main/docs/img/portada.png" width="100%" alt="Tekla MCP"/></a>
 
@@ -99,7 +99,7 @@ modelo**, con herramientas propias en **C# .NET**, **Python** y **Dynamo** sobre
 
 **BIM Specialists** — *by J. Adobbato & A. Rangel*.
 
-Ingeniería y automatización BIM para **infraestructura y edificación**: redes enterradas,
+Ingeniería y automatización BIM para **infraestructura, edificación e industria**: redes enterradas,
 obra lineal, estructuras y coordinación de modelos. La **A** del logo es un circuito: cada trazo
 es una red — tuberías, canalizaciones, datos — que conecta el diseño con la obra.
 
@@ -113,14 +113,14 @@ es una red — tuberías, canalizaciones, datos — que conecta el diseño con l
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-B4472A?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:joseadobbato@gmail.com)
+[![Email](https://img.shields.io/badge/Email-0E5E80?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:joseadobbato@gmail.com)
 &nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7A1E1A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseadobbato/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A1628?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseadobbato/)
 &nbsp;
-[![Repositorios](https://img.shields.io/badge/Repositorios-E0843A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joseadobbato13?tab=repositories)
+[![Repositorios](https://img.shields.io/badge/Repositorios-27B9DA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joseadobbato13?tab=repositories)
 
 </div>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E0843A,55:B4472A,100:7A1E1A&height=90&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:27B9DA,55:0E3A5A,100:0A1628&height=90&section=footer" width="100%"/>
 </div>
