@@ -1,7 +1,7 @@
 <!-- BANNER -->
 <div align="center">
 
-<img src="assets/banner.jpg" alt="BIM Specialists — by J. Adobbato & A. Rangel" width="100%"/>
+<img src="assets/banner_cian.jpg" alt="BIM Specialists — by J. Adobbato & A. Rangel" width="100%"/>
 
 <a href="https://github.com/Joseadobbato13">
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&pause=1000&color=27B9DA&center=true&vCenter=true&width=600&lines=Coordinaci%C3%B3n+y+automatizaci%C3%B3n+BIM;Civil+3D+%E2%80%A2+Revit+%E2%80%A2+Navisworks+%E2%80%A2+Tekla;Mediciones+desde+el+modelo+%E2%80%A2+4D+%E2%80%A2+IA" alt="typing"/>
@@ -9,11 +9,11 @@
 
 </div>
 
-<img src="assets/linea.svg" width="100%"/>
+<img src="assets/linea_azul.svg" width="100%"/>
 
 ## 🧭 Sobre mí
 
-<img src="assets/avatar.png" align="right" width="140" alt="BIM Specialists"/>
+<img src="assets/avatar_cian.png" align="right" width="140" alt="BIM Specialists"/>
 
 Ingeniero civil y **BIM Manager** en infraestructura lineal, edificación e industrial, tanto en
 diseño como en ejecución. Coordinación multidisciplinar, gestión de CDE y **mediciones desde el
@@ -27,7 +27,7 @@ modelo**, con herramientas propias en **C# .NET**, **Python** y **Dynamo** sobre
 
 <br clear="right"/>
 
-<img src="assets/linea.svg" width="100%"/>
+<img src="assets/linea_azul.svg" width="100%"/>
 
 ## 🛠️ Stack
 
@@ -55,7 +55,7 @@ modelo**, con herramientas propias en **C# .NET**, **Python** y **Dynamo** sobre
 
 </div>
 
-<img src="assets/linea.svg" width="100%"/>
+<img src="assets/linea_azul.svg" width="100%"/>
 
 ## 🚀 Qué hago
 
@@ -74,7 +74,7 @@ modelo**, con herramientas propias en **C# .NET**, **Python** y **Dynamo** sobre
 | 📍 **GIS y topografía** | QGIS, georreferenciación y polilíneas 3D para replanteo y levantamiento desde el modelo |
 | 📄 **Documentación** | Planos, tablas y memorias generados desde el modelo |
 
-<img src="assets/linea.svg" width="100%"/>
+<img src="assets/linea_azul.svg" width="100%"/>
 
 ## 📌 Proyectos destacados
 
@@ -88,13 +88,13 @@ modelo**, con herramientas propias en **C# .NET**, **Python** y **Dynamo** sobre
 > tuberías por diámetro, auditoría de atributos), downgrade de familias de **Revit**, y
 > automatización de **Civil 3D** (servidor MCP + plugin C#).
 
-<img src="assets/linea.svg" width="100%"/>
+<img src="assets/linea_azul.svg" width="100%"/>
 
-## <img src="assets/marca.png" height="26"/> BIM Specialists
+## <img src="assets/marca_cian.png" height="26"/> BIM Specialists
 
 <table>
 <tr>
-<td width="220" align="center"><img src="assets/logo.jpg" width="200" alt="BIM Specialists — by J. Adobbato & A. Rangel"/></td>
+<td width="220" align="center"><img src="assets/logo_cian.jpg" width="200" alt="BIM Specialists — by J. Adobbato & A. Rangel"/></td>
 <td>
 
 **BIM Specialists** — *by J. Adobbato & A. Rangel*.
@@ -107,7 +107,7 @@ es una red — tuberías, canalizaciones, datos — que conecta el diseño con l
 </tr>
 </table>
 
-<img src="assets/linea.svg" width="100%"/>
+<img src="assets/linea_azul.svg" width="100%"/>
 
 ## 📫 Contacto
 
